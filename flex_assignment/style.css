@@ -1,0 +1,204 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+    height: 50px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #7CFC00;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-item {
+    color: #eaeaea;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    color: #7CFC00;
+}
+.icon {
+    color: #7CFC00;
+    font-size: 22px;
+}
+
+
+
+/* Hero */
+.hero {
+    height: 500px;
+    background-image: url("food.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    color: white;
+    text-align: center;
+}
+
+.heading {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 16px;
+}
+
+/* Cards */
+.menu-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 260px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #666;
+    padding: 0 10px;
+}
+
+.card button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: red;
+}
+/* Reviews Section */
+.reviews-section {
+    background-color: #e6e6e6;
+    padding: 50px 0 60px;
+    text-align: center;
+}
+
+.reviews-section h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.reviews-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Review Card */
+.review-card {
+    background-color: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    text-align: left;
+}
+
+/* Profile + Stars */
+.review-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.review-top img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.stars {
+    color: gold;
+    font-size: 14px;
+}
+
+/* Text */
+.review-text {
+    font-size: 14px;
+    color: #555;
+    margin: 12px 0;
+    line-height: 1.4;
+}
+
+.reviewer {
+    text-align: right;
+    font-size: 13px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Footer */
+.footer {
+    background-color: black;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.social img {
+    width: 16px;
+    height: 16px;
+    margin-left: 15px;
+    cursor: pointer;
+}
